@@ -15,6 +15,3 @@ Note: You should only need to run configure_project.py once to begin working wit
 1. Open /build/reaper_waapi_transfer.sln
 2. With the appropriate build settings, [Release/Debug] & [x64], select Build > Build Solution from the Dropdown Menu, or use hotkey [Ctrl]+[Shift]+B
 3. If the build succeeded, the plugin will be in /build/reaper_waapi_transfer/[Release OR Debug]/reaper_waapi_transfer_x64.dll
-
-
-Note: You should only need to run configure_project.py once to begin working with the source, or anytime you need to make changes to the project settings.
